@@ -1,0 +1,85 @@
+* {
+     margin:0;
+     padding:0;
+     box-sizing:border-box;
+     font-family:"Poppins", sans-serif;
+    }
+body {
+     color:#333; 
+     background:#f8f9fa;
+     scroll-behavior:smooth; 
+    }
+
+    /* Navbar */
+.navbar {
+     background:#006400;
+      color:white;
+       padding:15px 30px;
+        display:flex;
+         justify-content:space-between; 
+         align-items:center;
+         }
+.navbar ul {
+     list-style:none;
+      display:flex;
+       gap:15px;
+    
+    }
+.navbar a {
+     color:white;
+      text-decoration:none;
+       font-weight:500;
+     }
+.navbar .cta { 
+    background:#00cc66;
+     padding:10px 20px;
+      border-radius:5px; 
+    }
+
+    /* Hero com imagem de fundo */
+.hero {
+  position:relative;
+  text-align:center;
+  padding:100px 20px;
+  background-image:url('curso_21_topo.jpg');
+  background-size:cover;
+  background-position:center;
+  color:white;
+}
+.hero::before {
+  content:"";
+  position:absolute;
+  top:0; left:0;
+  width:100%; height:100%;
+  background:rgba(0,0,0,0.5);
+  z-index:0;
+}
+.hero h2, .hero p, .hero a {
+     position:relative; z-index:1; }
+.hero h2 { font-size:2rem; margin-bottom:10px; }
+.hero p { margin-bottom:20px; font-size:1.1rem; }
+.btn-hero { background:white; color:#004d00; padding:12px 25px; border-radius:5px; font-weight:bold; text-decoration:none; transition:0.3s; }
+.btn-hero:hover { background:#00ff99; }
+
+/* Conteúdo */
+.content { padding:50px 20px; max-width:900px; margin:auto; }
+.content h2 { color:#004d00; margin-bottom:15px; }
+.content ul { list-style:none; padding-left:0; }
+.content li { margin-bottom:8px; }
+
+/* Formulário */
+.form-section { background:#e9fce9; padding:60px 20px; text-align:center; }
+form { display:flex; flex-direction:column; gap:10px; max-width:400px; margin:20px auto; }
+form input { padding:10px; border-radius:5px; border:1px solid #ccc; }
+form button { background:#00cc66; color:white; border:none; padding:10px; border-radius:5px; cursor:pointer; transition:0.3s; }
+form button:hover { background:#00994d; }
+.feedback { color:#004d00; font-weight:bold; margin-top:10px; }
+.links a { display:inline-block; margin:10px; color:#004d00; text-decoration:none; font-weight:500; }
+iframe { width:100%; height:300px; border:none; margin-top:20px; }
+
+/* Rodapé */
+footer { background:#004d00; color:white; text-align:center; padding:15px; }
+
+
+
+
